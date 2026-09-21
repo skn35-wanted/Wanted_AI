@@ -1,118 +1,108 @@
 {
   "ground_truth": {
-    "name": "오영수",
-    "resident_number": "190106-1199882",
-    "license_number": "11-23-402904-91",
-    "address": "광주광역시 용산구 가락길 지하197\n",
-    "issue_date": "2023.08.13.",
-    "expiry_date": "2033.08.13.",
-    "vehicle_class": "2종보통",
+    "name": "박성수",
+    "resident_number": "960217-1522706",
+    "license_number": "13-23-330113-21",
+    "address": "인천광역시 구로구 서초중앙로 769-7\n(서영김김읍)",
+    "issue_date": "2023.08.26.",
+    "expiry_date": "2033.08.26.",
+    "vehicle_class": "1종대형",
     "aptitude_label": "적성검사",
-    "aptitude_test_date": "2023.08.13.",
+    "aptitude_test_date": "2023.08.26.",
     "period_label": "기    간 :  ~",
     "condition_label": "조    건 :",
-    "secondary_code": "P191U",
-    "issuing_authority": "인천지방경찰청장"
+    "secondary_code": "A913Q",
+    "issuing_authority": "부산지방경찰청장"
   },
   "detected": [
     {
-      "label": "face",
-      "confidence": 0.987,
+      "label": "address",
+      "confidence": 0.986,
       "bbox": [
-        11.1,
-        60.3,
-        166.4,
-        267.1
+        172.3,
+        120.7,
+        329.7,
+        144.7
+      ]
+    },
+    {
+      "label": "face",
+      "confidence": 0.985,
+      "bbox": [
+        15.0,
+        62.5,
+        162.6,
+        244.2
       ]
     },
     {
       "label": "name",
-      "confidence": 0.981,
+      "confidence": 0.973,
       "bbox": [
-        180.8,
-        76.2,
-        217.3,
-        91.8
+        175.1,
+        77.2,
+        209.9,
+        90.5
       ]
     },
     {
-      "label": "address",
-      "confidence": 0.981,
+      "label": "issue_date",
+      "confidence": 0.969,
       "bbox": [
-        179.3,
-        128.2,
-        336.6,
-        142.7
+        160.1,
+        253.2,
+        235.8,
+        268.3
       ]
     },
     {
       "label": "resident_number",
-      "confidence": 0.975,
+      "confidence": 0.956,
       "bbox": [
-        179.2,
-        103.0,
-        294.7,
-        118.8
+        174.0,
+        98.8,
+        280.8,
+        112.7
       ]
     },
     {
       "label": "expiry_date",
-      "confidence": 0.941,
+      "confidence": 0.924,
       "bbox": [
-        232.9,
-        212.8,
-        294.4,
-        224.5
+        225.4,
+        196.8,
+        283.9,
+        207.7
       ]
     },
     {
       "label": "license_number",
-      "confidence": 0.926,
-      "bbox": [
-        185.6,
-        47.2,
-        368.3,
-        66.4
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.921,
-      "bbox": [
-        178.1,
-        125.7,
-        337.4,
-        139.9
-      ]
-    },
-    {
-      "label": "license_number",
-      "confidence": 0.918,
-      "bbox": [
-        184.5,
-        43.2,
-        368.5,
-        63.2
-      ]
-    },
-    {
-      "label": "resident_number",
-      "confidence": 0.517,
+      "confidence": 0.899,
       "bbox": [
         179.1,
-        99.6,
-        294.1,
-        115.4
+        51.2,
+        347.7,
+        68.9
       ]
     },
     {
-      "label": "expiry_date",
-      "confidence": 0.425,
+      "label": "license_number",
+      "confidence": 0.84,
       "bbox": [
-        232.4,
-        215.0,
-        295.1,
-        226.7
+        177.9,
+        46.8,
+        349.3,
+        65.0
+      ]
+    },
+    {
+      "label": "resident_number",
+      "confidence": 0.55,
+      "bbox": [
+        173.5,
+        96.2,
+        280.8,
+        110.3
       ]
     }
   ]

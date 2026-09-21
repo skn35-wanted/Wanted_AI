@@ -1,80 +1,90 @@
 {
   "ground_truth": {
-    "name": "김성민(承羅申)",
-    "resident_number": "670306-2332483",
-    "address": "대구광역시 강서구 선릉길 130",
-    "issue_date": "2020.07.10.",
-    "issuing_authority": "제주특별자치도 춘천시장"
+    "name": "문영순(玄珉敏)",
+    "resident_number": "270703-1909015",
+    "address": "전라남도 성남시 수정구 서초대가 89",
+    "issue_date": "2021.11.25.",
+    "issuing_authority": "울산광역시 청주시장"
   },
   "detected": [
     {
       "label": "resident_number",
-      "confidence": 0.988,
+      "confidence": 0.986,
       "bbox": [
-        167.1,
-        388.5,
-        781.9,
-        458.6
-      ]
-    },
-    {
-      "label": "issue_date",
-      "confidence": 0.978,
-      "bbox": [
-        604.4,
-        779.3,
-        915.4,
-        829.4
-      ]
-    },
-    {
-      "label": "name",
-      "confidence": 0.971,
-      "bbox": [
-        231.5,
-        258.0,
-        676.5,
-        329.0
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.968,
-      "bbox": [
-        144.8,
-        516.0,
-        757.7,
-        564.1
+        160.3,
+        381.4,
+        845.0,
+        460.2
       ]
     },
     {
       "label": "face",
-      "confidence": 0.961,
+      "confidence": 0.98,
       "bbox": [
-        999.7,
-        145.0,
-        1500.8,
-        678.9
+        1073.7,
+        165.5,
+        1568.4,
+        731.2
       ]
     },
     {
-      "label": "address",
-      "confidence": 0.815,
+      "label": "issue_date",
+      "confidence": 0.966,
       "bbox": [
-        140.0,
-        502.4,
-        768.7,
-        552.5
+        627.5,
+        795.4,
+        954.4,
+        854.1
+      ]
+    },
+    {
+      "label": "name",
+      "confidence": 0.964,
+      "bbox": [
+        249.8,
+        224.0,
+        731.1,
+        306.9
       ]
     },
     {
       "label": "resident_number",
-      "confidence": 0.397,
+      "confidence": 0.925,
       "bbox": [
-        159.6,
-        403.2,
-        789.2,
-        472.1
+        170.3,
+        360.8,
+        841.2,
+        442.6
+      ]
+    },
+    {
+      "label": "address",
+      "confidence": 0.882,
+      "bbox": [
+        144.8,
+        493.6,
+        928.5,
+        550.7
+      ]
+    },
+    {
+      "label": "address",
+      "confidence": 0.835,
+      "bbox": [
+        143.2,
+        509.7,
+        933.7,
+        562.3
+      ]
+    },
+    {
+      "label": "address",
+      "confidence": 0.492,
+      "bbox": [
+        136.0,
+        518.9,
+        920.9,
+        592.0
       ]
     }
   ]

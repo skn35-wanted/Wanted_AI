@@ -2,135 +2,175 @@
   "ground_truth": {
     "type": "PM",
     "nationality": "REPUBLIC OF KOREA",
-    "passport_number": "M02253999",
-    "surname": "CHA",
-    "given_names": "JIWOO",
-    "korean_name": "차지우",
-    "date_of_birth": "15 2월/FEB 1984",
-    "sex": "M",
-    "issue_date": "15 8월/AUG 2024",
-    "expiry_date": "15 8월/AUG 2034",
-    "mrz": "PMKORCHA<<JIWOO<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nM022539997KOR8402159M3408153<<<<<<<<<<<<<<84"
+    "passport_number": "M38114140",
+    "surname": "JEON",
+    "given_names": "YUJIN",
+    "korean_name": "전유진",
+    "date_of_birth": "13 10월/OCT 1986",
+    "sex": "F",
+    "issue_date": "15 8월/AUG 2025",
+    "expiry_date": "15 8월/AUG 2035",
+    "mrz": "PMKORJEON<<YUJIN<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nM381141402KOR8610139F3508159<<<<<<<<<<<<<<93"
   },
   "detected": [
     {
-      "label": "face",
-      "confidence": 0.987,
+      "label": "expiry_date",
+      "confidence": 0.976,
       "bbox": [
-        3.9,
-        150.8,
-        316.9,
-        491.9
+        633.8,
+        502.8,
+        864.0,
+        545.6
+      ]
+    },
+    {
+      "label": "sex",
+      "confidence": 0.973,
+      "bbox": [
+        647.3,
+        353.4,
+        663.4,
+        377.5
       ]
     },
     {
       "label": "passport_number",
-      "confidence": 0.986,
+      "confidence": 0.967,
       "bbox": [
-        659.3,
-        88.2,
-        840.6,
-        114.9
+        677.0,
+        153.0,
+        849.1,
+        182.6
       ]
     },
     {
-      "label": "date_of_birth",
-      "confidence": 0.981,
+      "label": "face",
+      "confidence": 0.96,
       "bbox": [
-        362.5,
-        327.3,
-        591.3,
-        356.3
+        7.0,
+        37.8,
+        312.6,
+        400.5
+      ]
+    },
+    {
+      "label": "name",
+      "confidence": 0.955,
+      "bbox": [
+        346.7,
+        237.5,
+        430.6,
+        269.6
+      ]
+    },
+    {
+      "label": "name",
+      "confidence": 0.954,
+      "bbox": [
+        354.0,
+        183.7,
+        441.8,
+        214.8
       ]
     },
     {
       "label": "mrz",
-      "confidence": 0.975,
+      "confidence": 0.95,
       "bbox": [
-        22.3,
-        526.9,
-        1024.0,
+        0.0,
+        515.6,
+        982.6,
         600.0
       ]
     },
     {
       "label": "name",
-      "confidence": 0.972,
+      "confidence": 0.941,
       "bbox": [
-        356.4,
-        282.4,
-        445.4,
-        309.5
+        361.9,
+        131.4,
+        440.5,
+        161.1
       ]
     },
     {
-      "label": "name",
-      "confidence": 0.972,
+      "label": "passport_number",
+      "confidence": 0.932,
       "bbox": [
-        348.2,
-        227.7,
-        457.9,
-        255.5
+        675.5,
+        143.3,
+        848.8,
+        180.8
       ]
     },
     {
       "label": "issue_date",
-      "confidence": 0.963,
+      "confidence": 0.917,
       "bbox": [
-        378.7,
-        445.1,
-        621.0,
-        473.0
+        324.6,
+        435.1,
+        553.4,
+        479.0
       ]
     },
     {
       "label": "name",
-      "confidence": 0.962,
+      "confidence": 0.864,
       "bbox": [
-        338.1,
-        175.3,
-        414.4,
-        203.1
+        359.8,
+        126.6,
+        441.2,
+        156.1
+      ]
+    },
+    {
+      "label": "mrz",
+      "confidence": 0.856,
+      "bbox": [
+        0.0,
+        535.3,
+        810.6,
+        600.0
       ]
     },
     {
       "label": "expiry_date",
-      "confidence": 0.949,
+      "confidence": 0.8,
       "bbox": [
-        701.6,
-        417.5,
-        936.0,
-        445.9
-      ]
-    },
-    {
-      "label": "sex",
-      "confidence": 0.933,
-      "bbox": [
-        688.3,
-        307.1,
-        717.7,
-        331.2
-      ]
-    },
-    {
-      "label": "expiry_date",
-      "confidence": 0.889,
-      "bbox": [
-        699.7,
-        407.7,
-        938.2,
-        438.8
+        632.9,
+        491.5,
+        861.8,
+        540.8
       ]
     },
     {
       "label": "date_of_birth",
-      "confidence": 0.874,
+      "confidence": 0.799,
       "bbox": [
-        362.0,
-        333.0,
-        590.5,
-        360.7
+        341.1,
+        304.2,
+        578.6,
+        347.4
+      ]
+    },
+    {
+      "label": "date_of_birth",
+      "confidence": 0.752,
+      "bbox": [
+        337.0,
+        318.6,
+        579.2,
+        357.1
+      ]
+    },
+    {
+      "label": "date_of_birth",
+      "confidence": 0.316,
+      "bbox": [
+        341.0,
+        297.1,
+        577.2,
+        336.9
       ]
     }
   ]

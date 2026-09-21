@@ -2,125 +2,145 @@
   "ground_truth": {
     "type": "PM",
     "nationality": "REPUBLIC OF KOREA",
-    "passport_number": "M14887772",
-    "surname": "AHN",
-    "given_names": "CHAEEUN",
-    "korean_name": "안채은",
-    "date_of_birth": "28 4월/APR 1982",
+    "passport_number": "M69756175",
+    "surname": "KO",
+    "given_names": "MINSEO",
+    "korean_name": "고민서",
+    "date_of_birth": "13 9월/SEP 1996",
     "sex": "F",
-    "issue_date": "15 8월/AUG 2023",
-    "expiry_date": "15 8월/AUG 2033",
-    "mrz": "PMKORAHN<<CHAEEUN<<<<<<<<<<<<<<<<<<<<<<<<<<<\nM148877724KOR8204289F3308151<<<<<<<<<<<<<<80"
+    "issue_date": "15 8월/AUG 2025",
+    "expiry_date": "15 8월/AUG 2035",
+    "mrz": "PMKORKO<<MINSEO<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nM697561751KOR9609133F3508152<<<<<<<<<<<<<<65"
   },
   "detected": [
     {
-      "label": "face",
-      "confidence": 0.988,
+      "label": "name",
+      "confidence": 0.98,
       "bbox": [
-        39.2,
-        101.3,
-        281.1,
-        469.0
+        353.3,
+        199.7,
+        462.5,
+        226.4
+      ]
+    },
+    {
+      "label": "face",
+      "confidence": 0.978,
+      "bbox": [
+        50.2,
+        80.3,
+        315.2,
+        402.2
       ]
     },
     {
       "label": "expiry_date",
-      "confidence": 0.977,
+      "confidence": 0.978,
       "bbox": [
-        590.9,
-        475.4,
-        806.3,
-        505.2
-      ]
-    },
-    {
-      "label": "date_of_birth",
-      "confidence": 0.977,
-      "bbox": [
-        320.3,
-        331.2,
-        517.5,
-        360.2
-      ]
-    },
-    {
-      "label": "name",
-      "confidence": 0.976,
-      "bbox": [
-        324.8,
-        208.2,
-        462.0,
-        238.3
+        594.8,
+        455.9,
+        791.0,
+        484.9
       ]
     },
     {
       "label": "passport_number",
-      "confidence": 0.974,
-      "bbox": [
-        609.2,
-        82.0,
-        773.9,
-        110.7
-      ]
-    },
-    {
-      "label": "name",
-      "confidence": 0.972,
-      "bbox": [
-        322.8,
-        268.3,
-        397.0,
-        299.4
-      ]
-    },
-    {
-      "label": "name",
       "confidence": 0.965,
       "bbox": [
-        326.5,
-        146.0,
-        389.5,
-        176.5
+        633.9,
+        139.9,
+        784.8,
+        165.1
+      ]
+    },
+    {
+      "label": "date_of_birth",
+      "confidence": 0.964,
+      "bbox": [
+        340.8,
+        304.6,
+        526.7,
+        332.9
+      ]
+    },
+    {
+      "label": "mrz",
+      "confidence": 0.96,
+      "bbox": [
+        7.5,
+        490.6,
+        846.4,
+        593.7
+      ]
+    },
+    {
+      "label": "name",
+      "confidence": 0.958,
+      "bbox": [
+        347.1,
+        245.7,
+        419.8,
+        272.6
       ]
     },
     {
       "label": "issue_date",
-      "confidence": 0.962,
+      "confidence": 0.954,
       "bbox": [
-        317.4,
-        466.0,
-        519.5,
-        495.1
+        327.9,
+        421.3,
+        525.5,
+        449.3
+      ]
+    },
+    {
+      "label": "name",
+      "confidence": 0.936,
+      "bbox": [
+        358.8,
+        144.3,
+        400.1,
+        169.8
+      ]
+    },
+    {
+      "label": "issue_date",
+      "confidence": 0.891,
+      "bbox": [
+        326.3,
+        416.3,
+        525.7,
+        444.3
+      ]
+    },
+    {
+      "label": "expiry_date",
+      "confidence": 0.838,
+      "bbox": [
+        593.2,
+        448.8,
+        791.9,
+        481.1
       ]
     },
     {
       "label": "sex",
-      "confidence": 0.954,
+      "confidence": 0.803,
       "bbox": [
-        597.4,
-        333.8,
-        611.8,
-        361.5
+        607.4,
+        329.3,
+        621.2,
+        351.9
       ]
     },
     {
-      "label": "mrz",
-      "confidence": 0.93,
+      "label": "passport_number",
+      "confidence": 0.724,
       "bbox": [
-        27.5,
-        557.6,
-        887.4,
-        599.2
-      ]
-    },
-    {
-      "label": "mrz",
-      "confidence": 0.605,
-      "bbox": [
-        41.9,
-        568.5,
-        862.7,
-        600.0
+        633.4,
+        133.7,
+        784.3,
+        159.7
       ]
     }
   ]
