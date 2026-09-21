@@ -1,98 +1,48 @@
 {
   "ground_truth": {
-    "name": "최미숙",
-    "resident_number": "630901-1159758",
-    "license_number": "15-23-706114-91",
-    "address": "경상남도 포천시 역삼가 423\n(도현장김읍)",
-    "issue_date": "2023.05.29.",
-    "expiry_date": "2033.05.29.",
-    "vehicle_class": "1종대형",
+    "name": "박성민",
+    "resident_number": "550211-2147643",
+    "license_number": "18-21-125025-81",
+    "address": "서울특별시 중구 서초대171가 871-35\n",
+    "issue_date": "2021.09.16.",
+    "expiry_date": "2031.09.16.",
+    "vehicle_class": "2종소형",
     "aptitude_label": "적성검사",
-    "aptitude_test_date": "2023.05.29.",
+    "aptitude_test_date": "2021.09.16.",
     "period_label": "기    간 :  ~",
     "condition_label": "조    건 :",
-    "secondary_code": "G265S",
-    "issuing_authority": "서울지방경찰청장"
+    "secondary_code": "Y612P",
+    "issuing_authority": "경기북부지방경찰청장"
   },
   "detected": [
     {
       "label": "face",
-      "confidence": 0.99,
+      "confidence": 0.902,
       "bbox": [
-        10.6,
-        65.1,
-        156.2,
-        264.7
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.984,
-      "bbox": [
-        167.6,
-        125.0,
-        297.9,
-        152.6
+        7.1,
+        81.0,
+        183.9,
+        275.0
       ]
     },
     {
       "label": "license_number",
-      "confidence": 0.978,
-      "bbox": [
-        171.1,
-        47.7,
-        354.7,
-        65.9
-      ]
-    },
-    {
-      "label": "name",
-      "confidence": 0.977,
-      "bbox": [
-        169.8,
-        77.8,
-        206.0,
-        92.4
-      ]
-    },
-    {
-      "label": "resident_number",
-      "confidence": 0.965,
-      "bbox": [
-        168.5,
-        101.4,
-        281.9,
-        115.6
-      ]
-    },
-    {
-      "label": "expiry_date",
-      "confidence": 0.951,
-      "bbox": [
-        226.2,
-        211.2,
-        290.0,
-        223.6
-      ]
-    },
-    {
-      "label": "resident_number",
-      "confidence": 0.895,
-      "bbox": [
-        167.8,
-        103.4,
-        283.2,
-        118.7
-      ]
-    },
-    {
-      "label": "license_number",
-      "confidence": 0.779,
+      "confidence": 0.69,
       "bbox": [
         172.3,
-        43.8,
-        354.1,
-        62.2
+        23.9,
+        362.4,
+        49.5
+      ]
+    },
+    {
+      "label": "license_number",
+      "confidence": 0.586,
+      "bbox": [
+        172.0,
+        20.3,
+        362.8,
+        43.8
       ]
     }
   ]

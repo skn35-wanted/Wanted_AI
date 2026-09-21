@@ -1,130 +1,60 @@
 {
   "ground_truth": {
-    "name": "박영희(文賢京)",
-    "resident_number": "100506-1444454",
-    "address": "세종특별자치시 관악구 삼성127거리 183",
-    "issue_date": "2022.08.27.",
-    "issuing_authority": "울산광역시 군산시장"
+    "name": "김건우(洙洪相)",
+    "resident_number": "110104-2638781",
+    "address": "제주특별자치도 음성군 삼성5거리 529",
+    "issue_date": "2020.11.11.",
+    "issuing_authority": "강원특별자치도 창원시장"
   },
   "detected": [
     {
-      "label": "issue_date",
-      "confidence": 0.98,
-      "bbox": [
-        579.5,
-        776.3,
-        892.0,
-        835.8
-      ]
-    },
-    {
-      "label": "resident_number",
-      "confidence": 0.954,
-      "bbox": [
-        181.1,
-        368.5,
-        797.2,
-        450.5
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.951,
-      "bbox": [
-        138.2,
-        448.0,
-        940.7,
-        534.2
-      ]
-    },
-    {
-      "label": "name",
-      "confidence": 0.945,
-      "bbox": [
-        255.6,
-        225.4,
-        692.8,
-        309.8
-      ]
-    },
-    {
       "label": "face",
-      "confidence": 0.94,
+      "confidence": 0.993,
       "bbox": [
-        1008.1,
-        184.6,
-        1526.1,
-        723.1
+        1001.9,
+        102.9,
+        1495.5,
+        650.3
       ]
     },
     {
       "label": "resident_number",
-      "confidence": 0.89,
+      "confidence": 0.986,
       "bbox": [
-        180.8,
-        353.8,
-        785.7,
-        433.2
+        164.5,
+        412.2,
+        783.0,
+        478.3
       ]
     },
     {
       "label": "issue_date",
-      "confidence": 0.758,
+      "confidence": 0.983,
       "bbox": [
-        580.6,
-        765.5,
-        889.7,
-        824.4
+        624.3,
+        781.6,
+        937.4,
+        830.9
+      ]
+    },
+    {
+      "label": "address",
+      "confidence": 0.981,
+      "bbox": [
+        143.0,
+        532.8,
+        913.9,
+        578.7
       ]
     },
     {
       "label": "name",
-      "confidence": 0.745,
+      "confidence": 0.975,
       "bbox": [
-        254.0,
-        245.1,
-        692.4,
-        321.1
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.681,
-      "bbox": [
-        139.3,
-        470.7,
-        948.0,
-        543.2
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.472,
-      "bbox": [
-        140.9,
-        484.4,
-        940.7,
-        558.9
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.455,
-      "bbox": [
-        145.3,
-        503.2,
-        934.4,
-        599.4
-      ]
-    },
-    {
-      "label": "resident_number",
-      "confidence": 0.432,
-      "bbox": [
-        163.1,
-        384.8,
-        797.7,
-        462.6
+        217.5,
+        274.6,
+        664.1,
+        345.2
       ]
     }
   ]

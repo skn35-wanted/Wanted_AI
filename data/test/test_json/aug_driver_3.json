@@ -1,118 +1,148 @@
 {
   "ground_truth": {
-    "name": "박성훈",
-    "resident_number": "950501-1851637",
-    "license_number": "16-24-321479-51",
-    "address": "전북특별자치도 천안시 서북구 학동거리 134-11\n",
-    "issue_date": "2024.06.02.",
-    "expiry_date": "2034.06.02.",
+    "name": "고은지",
+    "resident_number": "790909-2168144",
+    "license_number": "20-19-938958-11",
+    "address": "세종특별자치시 은평구 삼성길 지하20\n",
+    "issue_date": "2019.08.15.",
+    "expiry_date": "2029.08.15.",
     "vehicle_class": "원동기장치자전거",
     "aptitude_label": "적성검사",
-    "aptitude_test_date": "2024.06.02.",
+    "aptitude_test_date": "2019.08.15.",
     "period_label": "기    간 :  ~",
     "condition_label": "조    건 :",
-    "secondary_code": "B270V",
+    "secondary_code": "V543E",
     "issuing_authority": "경기북부지방경찰청장"
   },
   "detected": [
     {
-      "label": "face",
-      "confidence": 0.994,
+      "label": "resident_number",
+      "confidence": 0.987,
       "bbox": [
-        4.4,
-        67.4,
-        160.5,
-        264.0
+        163.9,
+        95.0,
+        277.7,
+        111.7
       ]
     },
     {
       "label": "resident_number",
-      "confidence": 0.984,
+      "confidence": 0.983,
       "bbox": [
-        172.4,
-        103.6,
-        292.6,
-        118.5
+        163.8,
+        92.8,
+        276.6,
+        107.9
       ]
     },
     {
-      "label": "name",
+      "label": "face",
+      "confidence": 0.98,
+      "bbox": [
+        2.4,
+        83.8,
+        158.3,
+        272.9
+      ]
+    },
+    {
+      "label": "license_number",
+      "confidence": 0.976,
+      "bbox": [
+        156.6,
+        34.1,
+        337.2,
+        53.7
+      ]
+    },
+    {
+      "label": "issue_date",
+      "confidence": 0.974,
+      "bbox": [
+        180.9,
+        264.3,
+        260.8,
+        279.0
+      ]
+    },
+    {
+      "label": "license_number",
       "confidence": 0.971,
       "bbox": [
-        171.3,
-        80.9,
-        209.4,
-        95.0
+        160.2,
+        39.0,
+        337.8,
+        59.9
       ]
     },
     {
       "label": "expiry_date",
-      "confidence": 0.969,
+      "confidence": 0.97,
       "bbox": [
-        242.9,
-        211.4,
-        307.7,
-        223.0
+        237.9,
+        190.8,
+        299.1,
+        202.3
       ]
     },
     {
-      "label": "license_number",
-      "confidence": 0.961,
+      "label": "name",
+      "confidence": 0.958,
       "bbox": [
-        171.0,
-        47.7,
-        361.5,
-        65.6
+        162.9,
+        81.8,
+        199.4,
+        95.4
+      ]
+    },
+    {
+      "label": "expiry_date",
+      "confidence": 0.954,
+      "bbox": [
+        237.4,
+        193.4,
+        298.6,
+        204.9
       ]
     },
     {
       "label": "address",
-      "confidence": 0.96,
+      "confidence": 0.943,
       "bbox": [
-        174.2,
-        129.9,
-        411.7,
-        141.9
+        165.7,
+        118.3,
+        338.4,
+        133.2
       ]
     },
     {
       "label": "address",
-      "confidence": 0.955,
+      "confidence": 0.733,
       "bbox": [
-        173.2,
-        127.5,
-        399.7,
-        139.2
+        165.5,
+        113.0,
+        338.8,
+        130.4
       ]
     },
     {
       "label": "license_number",
-      "confidence": 0.755,
+      "confidence": 0.536,
       "bbox": [
-        174.3,
-        51.2,
-        359.7,
-        69.0
+        159.4,
+        43.3,
+        338.5,
+        62.6
       ]
     },
     {
       "label": "resident_number",
-      "confidence": 0.721,
+      "confidence": 0.513,
       "bbox": [
-        172.0,
-        101.5,
-        289.3,
-        115.6
-      ]
-    },
-    {
-      "label": "address",
-      "confidence": 0.71,
-      "bbox": [
-        172.8,
-        125.5,
-        386.2,
-        137.0
+        164.0,
+        98.7,
+        269.2,
+        114.3
       ]
     }
   ]
